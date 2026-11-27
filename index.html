@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1-on-1 Expert Session Recordings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Crio.Do Resource Library</p>
+        <h1>1-on-1 Expert Session Recordings</h1>
+        <p class="subtitle">Browse expert session recordings by program and expert.</p>
+      </div>
+      <div class="hero-count">
+        <span id="visibleCount">0</span>
+        <small>recordings</small>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="Recording filters">
+      <div class="control">
+        <label for="programFilter">Program</label>
+        <select id="programFilter">
+          <option value="">All Programs</option>
+        </select>
+      </div>
+      <div class="control">
+        <label for="expertFilter">Expert</label>
+        <select id="expertFilter">
+          <option value="">All Experts</option>
+        </select>
+      </div>
+      <div class="control search-control">
+        <label for="searchInput">Search</label>
+        <input id="searchInput" type="search" placeholder="Search program or expert" />
+      </div>
+      <button id="resetButton" class="reset-button" type="button">Reset</button>
+    </section>
+
+    <section id="recordingGrid" class="recording-grid" aria-live="polite"></section>
+
+    <div id="emptyState" class="empty-state" hidden>
+      <h2>No recordings found</h2>
+      <p>Try changing or clearing the filters.</p>
+    </div>
+  </main>
+
+  <div id="videoModal" class="modal" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close">×</button>
+      <div class="modal-header">
+        <p class="eyebrow">Expert Session</p>
+        <h2 id="modalTitle">Recording</h2>
+        <p id="modalMeta"></p>
+      </div>
+      <video id="modalVideo" controls playsinline preload="metadata"></video>
+      <a id="openRecording" class="open-link" target="_blank" rel="noopener noreferrer">Open recording in new tab</a>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

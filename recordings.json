@@ -1,0 +1,149 @@
+[
+  {
+    "id": 1,
+    "recording": "https://100ms-session-recordings.s3.ap-south-1.amazonaws.com/prod/beam/6703b85efbcdd40b918ac685/20241007/Rec-6703b85efbcdd40b918ac685-1728305735910.mp4",
+    "program": "Fellowship Program in Software Development",
+    "expert": "Mohak",
+    "date": "07 Oct 2024"
+  },
+  {
+    "id": 2,
+    "recording": "https://100ms-session-recordings.s3.ap-south-1.amazonaws.com/prod/beam/670cf0cc0afcd7c4973f2be3/20241014/Rec-670cf0cc0afcd7c4973f2be3-1728905151724.mp4",
+    "program": "Fellowship Program in Software Development",
+    "expert": "Mohak",
+    "date": "14 Oct 2024"
+  },
+  {
+    "id": 3,
+    "recording": "https://100ms-session-recordings.s3.ap-south-1.amazonaws.com/prod/beam/670f8daffbcdd40b918cb42c/20241016/Rec-670f8daffbcdd40b918cb42c-1729077831320.mp4",
+    "program": "Fellowship Program in Software Development",
+    "expert": "Mohak",
+    "date": "16 Oct 2024"
+  },
+  {
+    "id": 4,
+    "recording": "https://100ms-session-recordings.s3.ap-south-1.amazonaws.com/prod/beam/67123d7d3e264e725c7b88c4/20241018/Rec-67123d7d3e264e725c7b88c4-1729250834299.mp4",
+    "program": "Fellowship Program in Software Development",
+    "expert": "Mohak",
+    "date": "18 Oct 2024"
+  },
+  {
+    "id": 5,
+    "recording": "https://100ms-session-recordings.s3.ap-south-1.amazonaws.com/prod/beam/672b6f048cef9ca3355ef4cd/20241106/Rec-672b6f048cef9ca3355ef4cd-1730900367598.mp4",
+    "program": "Fellowship Program in Software Development",
+    "expert": "Shivam",
+    "date": "06 Nov 2024"
+  },
+  {
+    "id": 6,
+    "recording": "https://100ms-session-recordings.s3.ap-south-1.amazonaws.com/prod/beam/672df4f43e264e725c7f5fff/20241108/Rec-672df4f43e264e725c7f5fff-1731070581274.mp4",
+    "program": "Fellowship Program in Software Development",
+    "expert": "Prashanth",
+    "date": "08 Nov 2024"
+  },
+  {
+    "id": 7,
+    "recording": "https://100ms-session-recordings.s3.ap-south-1.amazonaws.com/prod/beam/673473ddc415ca3ea28069f1/20241113/Rec-673473ddc415ca3ea28069f1-1731496960219.mp4",
+    "program": "Fellowship Program in Software Development",
+    "expert": "Mohak",
+    "date": "13 Nov 2024"
+  },
+  {
+    "id": 8,
+    "recording": "https://100ms-session-recordings.s3.ap-south-1.amazonaws.com/prod/beam/6735e5b23e264e725c808b99/20241114/Rec-6735e5b23e264e725c808b99-1731592559591.mp4",
+    "program": "Fellowship Program in Software Development",
+    "expert": "Shivam",
+    "date": "14 Nov 2024"
+  },
+  {
+    "id": 9,
+    "recording": "https://100ms-session-recordings.s3.ap-south-1.amazonaws.com/prod/beam/67374447c415ca3ea280d89b/20241115/Rec-67374447c415ca3ea280d89b-1731677050572.mp4",
+    "program": "Fellowship Program in Software Development",
+    "expert": "Kiran",
+    "date": "15 Nov 2024"
+  },
+  {
+    "id": 10,
+    "recording": "https://100ms-session-recordings.s3.ap-south-1.amazonaws.com/prod/beam/671247ae3e264e725c7b8c02/20241018/Rec-671247ae3e264e725c7b8c02-1729256433271.mp4",
+    "program": "Fellowship Program in QA Automation",
+    "expert": "Atri",
+    "date": "18 Oct 2024"
+  },
+  {
+    "id": 11,
+    "recording": "https://100ms-session-recordings.s3.ap-south-1.amazonaws.com/prod/beam/6749726cb72a0fec60a16a6b/20241129/Rec-6749726cb72a0fec60a16a6b-1732879404040.mp4",
+    "program": "Fellowship Program in QA Automation",
+    "expert": "Atri",
+    "date": "29 Nov 2024"
+  },
+  {
+    "id": 12,
+    "recording": "https://sessions-archive-v1.s3.ap-south-1.amazonaws.com/53628_2024-02-24T11-04-02Z.mp4",
+    "program": "Fellowship Program in Software Development (Premium)",
+    "expert": "Krishna",
+    "date": "24 Feb 2024"
+  },
+  {
+    "id": 13,
+    "recording": "https://sessions-archive-v1.s3.ap-south-1.amazonaws.com/50888_2024-02-08T15-48-13Z.mp4",
+    "program": "Fellowship Program in Software Development (Premium)",
+    "expert": "Krishna",
+    "date": "08 Feb 2024"
+  },
+  {
+    "id": 14,
+    "recording": "https://sessions-archive-v1.s3.ap-south-1.amazonaws.com/51874_2024-02-13T15-28-14Z.mp4",
+    "program": "Fellowship Program in Software Development (Premium)",
+    "expert": "Krishna",
+    "date": "13 Feb 2024"
+  },
+  {
+    "id": 15,
+    "recording": "https://sessions-archive-v1.s3.ap-south-1.amazonaws.com/53309_2024-02-22T15-24-13Z.mp4",
+    "program": "Fellowship Program in QA Automation",
+    "expert": "Kiran",
+    "date": "22 Feb 2024"
+  },
+  {
+    "id": 16,
+    "recording": "https://sessions-archive-v1.s3.ap-south-1.amazonaws.com/56729_2024-03-02T09-31-35Z.mp4",
+    "program": "Fellowship Program in QA Automation",
+    "expert": "Kiran",
+    "date": "02 Mar 2024"
+  },
+  {
+    "id": 17,
+    "recording": "https://sessions-archive-v1.s3.ap-south-1.amazonaws.com/54741_2024-02-27T15-59-27Z.mp4",
+    "program": "Fellowship Program in QA Automation",
+    "expert": "Bhism",
+    "date": "27 Feb 2024"
+  },
+  {
+    "id": 18,
+    "recording": "https://sessions-archive-v1.s3.ap-south-1.amazonaws.com/67603_2024-04-29T19-06-23Z.mp4",
+    "program": "Fellowship Program in QA Automation",
+    "expert": "Krishna",
+    "date": "29 Apr 2024"
+  },
+  {
+    "recording": "https://100ms-session-recordings.s3.ap-south-1.amazonaws.com/prod/beam/67066bd30afcd7c4973e42dd/20241009/Rec-67066bd30afcd7c4973e42dd-1728477781310.mp4",
+    "program": "Data Analytics",
+    "expert": "Krishna",
+    "date": "09 Oct 2024",
+    "id": 19
+  },
+  {
+    "recording": "https://100ms-session-recordings.s3.ap-south-1.amazonaws.com/prod/beam/673dcc21c415ca3ea281beb7/20241120/Rec-673dcc21c415ca3ea281beb7-1732103412836.mp4",
+    "program": "Data Analytics",
+    "expert": "Prashanth",
+    "date": "20 Nov 2024",
+    "id": 20
+  },
+  {
+    "recording": "https://100ms-session-recordings.s3.ap-south-1.amazonaws.com/prod/beam/67cad4ceb72a0fec60bc8358/20250308/Rec-67cad4ceb72a0fec60bc8358-1741436526500.mp4",
+    "program": "DA/DS Job Opportunities",
+    "expert": "Krishna",
+    "date": "08 Mar 2025",
+    "id": 21
+  }
+]
